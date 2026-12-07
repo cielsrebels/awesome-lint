@@ -3,6 +3,7 @@ import badge from './badge.js';
 import contributing from './contributing.js';
 /// import gitRepoAge from './git-repo-age.js';
 import github from './github.js';
+import headerImage from './header-image.js';
 import license from './license.js';
 import listItem from './list-item.js';
 import balancedPunctuation from './balanced-punctuation.js';
@@ -31,6 +32,7 @@ const createRules = (options = {}) => {
 		// gitRepoAge,
 
 		[github, ['error']],
+		[headerImage, ['error']],
 		[license, ['error']],
 		[listItem, ['error']],
 		[balancedPunctuation, ['error']],
